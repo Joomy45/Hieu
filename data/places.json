@@ -1,0 +1,882 @@
+[
+  {
+    "id": "vietnam",
+    "name": "Việt Nam",
+    "englishName": "Vietnam",
+    "flag": "🇻🇳",
+    "region": "ĐÔNG NAM Á",
+    "continent": "Châu Á",
+    "tagline": "Nước dùng thơm, rau thơm tươi và nhịp sống bên bàn ăn.",
+    "coordinates": { "lat": 21.0285, "lon": 105.8542 },
+    "beverage": {
+      "name": "Cà phê sữa đá",
+      "englishName": "Vietnamese iced coffee",
+      "emoji": "☕",
+      "note": "Cà phê pha phin, sữa đặc và đá.",
+      "story": "Cà phê được đưa vào Việt Nam từ thế kỷ 19. Cách pha bằng phin với sữa đặc trở thành một nhịp quen thuộc của buổi sáng."
+    },
+    "description": "Từ những hàng quán buổi sớm đến mâm cơm gia đình, ẩm thực Việt cân bằng vị tươi của rau thơm, độ đậm đà của nước dùng và sự phong phú của nguyên liệu địa phương.",
+    "culture": "Bữa cơm Việt thường xoay quanh cơm, rau và một món mặn, với nước chấm đóng vai trò điều vị. Ở mỗi vùng, cách nêm và nguyên liệu tươi thay đổi, tạo nên những phiên bản rất riêng của cùng một món.",
+    "history": "Phở được ghi nhận phổ biến từ đầu thế kỷ 20 ở miền Bắc, hình thành trong giao thoa nguyên liệu địa phương và kỹ thuật nấu nước dùng. Ngày nay phở có nhiều biến thể Bắc – Nam, mỗi gia đình lại có cách nêm riêng.",
+    "flavor": { "sweet": 2, "sour": 1, "salty": 3, "bitter": 1, "spicy": 1, "umami": 4 },
+    "dish": {
+      "name": "Phở bò",
+      "englishName": "Beef pho",
+      "image": "download (12).jpg",
+      "photoAlt": "Thành phần phở bò Việt Nam được minh họa theo từng lớp",
+      "note": "Nước dùng thơm, bánh phở mềm và rau thơm tươi.",
+      "serves": 4,
+      "prepMinutes": 35,
+      "cookMinutes": 180,
+      "difficulty": "Trung bình",
+      "hotspots": [
+        { "x": 50, "y": 50, "label": "Nước dùng", "text": "Nước dùng hầm xương, nướng gừng và hành — phần quyết định hương vị của tô phở." },
+        { "x": 46, "y": 74, "label": "Bánh phở", "text": "Bánh phở trần mềm rồi chan nước dùng thật nóng để thịt bò vừa chín tới." },
+        { "x": 74, "y": 70, "label": "Rau ăn kèm", "text": "Giá đỗ, rau thơm, chanh và ớt được thêm tùy khẩu vị." }
+      ],
+      "ingredients": [
+        {
+          "name": "Bánh phở tươi", "amount": 600, "unit": "g",
+          "english": "Fresh flat rice noodles", "flavor": "Mềm, dai nhẹ",
+          "role": "Sợi bánh là nền của tô phở, giữ vị thanh và độ dai.",
+          "tip": "Chọn bánh còn mềm, không chua; bảo quản ngăn mát và dùng trong 1–2 ngày.",
+          "substitute": "Bánh phở khô ngâm mềm hoặc bún tươi."
+        },
+        {
+          "name": "Thịt bò thái mỏng", "amount": 350, "unit": "g",
+          "english": "Thinly sliced beef", "flavor": "Ngọt thịt, đậm",
+          "role": "Thịt bò tái chín nhờ nước dùng sôi, tạo vị ngọt tự nhiên.",
+          "tip": "Chọn thịt tươi, thái ngang thớ thật mỏng; giữ lạnh đến khi dùng.",
+          "substitute": "Thịt gà thái mỏng hoặc nấm hương cho bản chay."
+        },
+        {
+          "name": "Nước dùng bò", "amount": 2, "unit": "l",
+          "english": "Beef broth", "flavor": "Đậm, thơm",
+          "role": "Linh hồn của món, mang vị xương hầm và gia vị nướng.",
+          "tip": "Hớt bọt thường xuyên; nêm nhạt hơn khẩu vị cuối vì còn chan bánh.",
+          "substitute": "Nước dùng gà hoặc nước dùng rau củ."
+        },
+        {
+          "name": "Gừng", "amount": 40, "unit": "g",
+          "english": "Ginger", "flavor": "Cay ấm, thơm",
+          "role": "Nướng gừng giúp khử mùi và thêm hương ấm cho nước dùng.",
+          "tip": "Chọn củ chắc, vỏ mỏng; nướng đến khi thơm rồi mới cho vào nồi.",
+          "substitute": "Sả hoặc riềng — khác hương nhưng vẫn thơm."
+        },
+        {
+          "name": "Hành tây", "amount": 1, "unit": "củ",
+          "english": "Onion", "flavor": "Ngọt nhẹ",
+          "role": "Hành nướng làm nước dùng ngọt hậu và thơm.",
+          "tip": "Chọn củ chắc tay; nướng sơ cho mặt cháy nhẹ trước khi cho vào nồi.",
+          "substitute": "Hành tím hoặc phần gốc hành lá."
+        },
+        {
+          "name": "Giá đỗ và rau thơm", "amount": 200, "unit": "g",
+          "english": "Bean sprouts and herbs", "flavor": "Tươi, the",
+          "role": "Rau ăn kèm cân bằng độ đậm và tạo cảm giác tươi mát.",
+          "tip": "Rửa kỹ, để ráo; rau thơm nên dùng trong ngày.",
+          "substitute": "Húng quế, ngò gai hoặc rau thơm theo mùa."
+        }
+      ],
+      "steps": [
+        "Nướng gừng và hành tây đến khi dậy mùi, sau đó cho vào nồi nước dùng bò đang nóng.",
+        "Nêm nước dùng theo khẩu vị và giữ sôi liu riu. Với nước dùng đã nấu sẵn, hâm nóng ít nhất 15 phút cùng gừng và hành.",
+        "Chần bánh phở theo hướng dẫn trên bao bì, chia vào bốn tô. Xếp thịt bò thái mỏng lên trên.",
+        "Rót nước dùng đang sôi vào tô để làm chín thịt. Dùng kèm giá đỗ, rau thơm, chanh và ớt."
+      ],
+      "story": "Phở có nhiều biến thể theo vùng miền và từng gia đình; cách nêm, loại thịt và rau ăn kèm đều có thể khác nhau."
+    }
+  },
+  {
+    "id": "japan",
+    "name": "Nhật Bản",
+    "englishName": "Japan",
+    "flag": "🇯🇵",
+    "region": "ĐÔNG Á",
+    "continent": "Châu Á",
+    "tagline": "Mùa vụ, sự chỉn chu và vị thanh của nguyên liệu.",
+    "coordinates": { "lat": 35.6762, "lon": 139.6503 },
+    "beverage": {
+      "name": "Matcha",
+      "englishName": "Matcha",
+      "emoji": "🍵",
+      "note": "Trà xanh nghiền mịn, đánh với nước nóng.",
+      "story": "Matcha gắn với nghi thức trà đạo Nhật Bản; bột trà xanh được đánh bọt trong bát trước khi thưởng thức."
+    },
+    "description": "Ẩm thực Nhật Bản đề cao mùa vụ, sự chỉn chu trong trình bày và hương vị tự nhiên của nguyên liệu — từ sushi thanh nhẹ đến những món ăn ấm áp thường ngày.",
+    "culture": "Ẩm thực Nhật chú trọng mùa vụ và cách trình bày, thường giữ hương vị nguyên liệu ở mức tối giản. Bữa ăn là sự cân bằng giữa cơm, canh, món chính và rau.",
+    "history": "Sushi khởi đầu từ cách bảo quản cá với cơm lên men; qua nhiều thế kỷ, cách làm rút ngắn và trở thành món ăn phổ biến với cơm giấm. Ngày nay có nhiều phong cách từ nigiri đến cuộn.",
+    "flavor": { "sweet": 1, "sour": 2, "salty": 3, "bitter": 0, "spicy": 0, "umami": 4 },
+    "dish": {
+      "name": "Sushi",
+      "englishName": "Sushi",
+      "image": "download (13).jpg",
+      "photoAlt": "Đĩa sushi nhiều màu sắc được trình bày trên nền đỏ",
+      "note": "Cơm giấm kết hợp hải sản và nguyên liệu theo mùa.",
+      "serves": 4,
+      "prepMinutes": 45,
+      "cookMinutes": 20,
+      "difficulty": "Cần chút khéo tay",
+      "hotspots": [
+        { "x": 50, "y": 58, "label": "Cơm giấm", "text": "Cơm trộn giấm, đường và muối — nền tảng giữ vị cân bằng cho miếng sushi." },
+        { "x": 43, "y": 40, "label": "Nhân cuộn", "text": "Nhân rau củ hoặc hải sản được chọn theo mùa và khẩu vị." },
+        { "x": 63, "y": 30, "label": "Rong biển", "text": "Lá nori giữ hình cuộn và thêm một lớp hương biển nhẹ." }
+      ],
+      "ingredients": [
+        {
+          "name": "Gạo sushi", "amount": 300, "unit": "g",
+          "english": "Short-grain sushi rice", "flavor": "Bùi, dẻo",
+          "role": "Cơm giấm là nền; độ dẻo quyết định độ kết dính của miếng sushi.",
+          "tip": "Chọn gạo hạt ngắn; vo nhẹ để giữ độ dẻo, không chà xát quá mạnh.",
+          "substitute": "Gạo Nhật cùng loại hoặc gạo nếp trộn một phần nhỏ."
+        },
+        {
+          "name": "Giấm gạo", "amount": 60, "unit": "ml",
+          "english": "Rice vinegar", "flavor": "Chua dịu",
+          "role": "Tạo vị chua thanh, giúp cơm bóng và thơm.",
+          "tip": "Dùng giấm gạo không pha; đong theo độ chua mong muốn.",
+          "substitute": "Giấm táo nhạt hơn hoặc giấm gạo pha loãng."
+        },
+        {
+          "name": "Đường", "amount": 20, "unit": "g",
+          "english": "Sugar", "flavor": "Ngọt",
+          "role": "Cân bằng vị chua của giấm.",
+          "tip": "Khuấy tan trong giấm ấm, không đun sôi mạnh.",
+          "substitute": "Mật ong hoặc đường phèn, điều chỉnh lượng."
+        },
+        {
+          "name": "Muối", "amount": 5, "unit": "g",
+          "english": "Salt", "flavor": "Mặn",
+          "role": "Làm nổi vị và giúp cơm giấm cân bằng hơn.",
+          "tip": "Dùng muối mịn để tan đều trong giấm.",
+          "substitute": "Muối biển nghiền mịn."
+        },
+        {
+          "name": "Rong biển nori", "amount": 4, "unit": "lá",
+          "english": "Nori sheets", "flavor": "Umami nhẹ, giòn",
+          "role": "Vỏ cuộn giữ hình và thêm hương biển.",
+          "tip": "Bảo quản kín, tránh ẩm; hơ nhẹ trên lửa trước khi cuộn.",
+          "substitute": "Khuôn cơm nắm hoặc rong biển snack dày hơn."
+        },
+        {
+          "name": "Dưa leo và bơ", "amount": 200, "unit": "g",
+          "english": "Cucumber and avocado", "flavor": "Mát, béo nhẹ",
+          "role": "Nhân rau củ tạo độ giòn và vị tươi.",
+          "tip": "Dưa leo bỏ ruột để không làm ướt cơm; chọn bơ chín vừa.",
+          "substitute": "Xoài xanh, củ cải muối hoặc đậu phụ."
+        }
+      ],
+      "steps": [
+        "Vo gạo đến khi nước trong, nấu theo hướng dẫn trên bao bì rồi để nghỉ 10 phút.",
+        "Khuấy giấm gạo với đường và muối. Trộn nhẹ vào cơm khi cơm còn ấm, sau đó để nguội.",
+        "Đặt rong biển lên mành cuốn, dàn cơm thành lớp mỏng và xếp nhân rau củ thành một hàng.",
+        "Cuộn chặt tay, làm ẩm dao rồi cắt thành từng miếng. Dùng ngay sau khi chuẩn bị."
+      ],
+      "story": "Sushi có nhiều hình thức và nguyên liệu; ảnh tham khảo thể hiện một đĩa sushi tổng hợp, không đại diện cho một phong cách duy nhất."
+    }
+  },
+  {
+    "id": "korea",
+    "name": "Hàn Quốc",
+    "englishName": "South Korea",
+    "flag": "🇰🇷",
+    "region": "ĐÔNG Á",
+    "continent": "Châu Á",
+    "tagline": "Nước dùng nóng, món ăn kèm và vị cay lên men.",
+    "coordinates": { "lat": 37.5665, "lon": 126.978 },
+    "beverage": {
+      "name": "Sikhye",
+      "englishName": "Sikhye rice punch",
+      "emoji": "🥛",
+      "note": "Thức uống gạo ngọt, thường dùng lạnh.",
+      "story": "Sikhye là thức uống truyền thống làm từ gạo, thường xuất hiện trong bữa ăn và dịp lễ của người Hàn."
+    },
+    "description": "Bữa ăn Hàn Quốc thường có cơm, món chính nóng hổi và nhiều món ăn kèm. Vị cay, lên men và nước dùng đậm đà cùng tạo nên những lớp hương vị đặc trưng.",
+    "culture": "Bữa ăn Hàn thường gồm cơm, canh và nhiều món ăn kèm (banchan). Vị cay, lên men và nước dùng đậm cùng xuất hiện trên một mâm ăn.",
+    "history": "Sundae là món dồi có nhiều biến thể theo vùng, thường dùng trong súp hoặc món ăn đường phố. Sundae-guk phản ánh cách tận dụng thực phẩm và nước dùng trong bếp Hàn.",
+    "flavor": { "sweet": 1, "sour": 1, "salty": 3, "bitter": 0, "spicy": 1, "umami": 4 },
+    "dish": {
+      "name": "Sundae-guk",
+      "englishName": "Korean blood-sausage soup",
+      "image": "로컬 플레이스 사진촬영__Client - '금성순대'_Photo - '엠오에이스튜디오' @moa_studio_kr__#플레이스사진촬영 #한식사진촬영 #음식사진촬영.jpg",
+      "photoAlt": "Tô súp sundae kiểu Hàn Quốc dùng kèm các món ăn phụ",
+      "note": "Tô súp nóng với sundae, thịt và hành lá.",
+      "serves": 4,
+      "prepMinutes": 15,
+      "cookMinutes": 35,
+      "difficulty": "Dễ làm tại nhà",
+      "hotspots": [
+        { "x": 50, "y": 42, "label": "Nước dùng", "text": "Nước dùng xương heo hầm trong, nêm nhẹ để giữ vị ngọt tự nhiên." },
+        { "x": 48, "y": 62, "label": "Sundae & thịt", "text": "Sundae và thịt heo chín được hâm nóng trong nước dùng trước khi dọn." },
+        { "x": 67, "y": 35, "label": "Hành lá", "text": "Hành lá và tiêu rắc cuối cùng để thêm hương tươi." }
+      ],
+      "ingredients": [
+        {
+          "name": "Nước dùng xương heo", "amount": 1.6, "unit": "l",
+          "english": "Pork bone broth", "flavor": "Đậm, béo",
+          "role": "Nền súp, quyết định độ ngọt và đậm.",
+          "tip": "Hầm và hớt bọt kỹ; nêm nhạt để còn chỉnh khi thêm sundae.",
+          "substitute": "Nước dùng bò hoặc nước dùng gà."
+        },
+        {
+          "name": "Sundae (dồi Hàn Quốc)", "amount": 300, "unit": "g",
+          "english": "Korean blood sausage", "flavor": "Đậm, béo",
+          "role": "Nguyên liệu chính của món, tạo kết cấu và vị đặc trưng.",
+          "tip": "Mua ở nơi uy tín; làm nóng kỹ trước khi dùng.",
+          "substitute": "Dồi heo kiểu khác hoặc thịt heo viên — hương vị sẽ khác."
+        },
+        {
+          "name": "Thịt heo chín thái lát", "amount": 200, "unit": "g",
+          "english": "Cooked sliced pork", "flavor": "Ngọt, mềm",
+          "role": "Thêm độ đậm và chất cho tô súp.",
+          "tip": "Dùng thịt đã nấu chín; hâm nóng đều trước khi dọn.",
+          "substitute": "Thịt bò chín hoặc đậu phụ chiên."
+        },
+        {
+          "name": "Hành lá", "amount": 3, "unit": "cây",
+          "english": "Scallions", "flavor": "Thơm nhẹ, the",
+          "role": "Rắc cuối cùng để thêm hương tươi.",
+          "tip": "Cắt khúc, dùng cả phần lá xanh.",
+          "substitute": "Hẹ hoặc ngò rí."
+        },
+        {
+          "name": "Tỏi băm", "amount": 2, "unit": "tép",
+          "english": "Minced garlic", "flavor": "Cay nồng, thơm",
+          "role": "Khử mùi và tạo nền thơm cho nước dùng.",
+          "tip": "Băm nhỏ; phi nhẹ nếu muốn hương thơm rõ hơn.",
+          "substitute": "Hành tím."
+        },
+        {
+          "name": "Muối và tiêu", "amount": 1, "unit": "vừa ăn",
+          "english": "Salt and pepper", "flavor": "Mặn, cay nhẹ",
+          "role": "Nêm nếm cuối cùng.",
+          "tip": "Nêm từng ít và nếm lại để không quá mặn.",
+          "substitute": "Nước mắm hoặc gia vị súp, giảm lượng muối."
+        }
+      ],
+      "steps": [
+        "Đun nóng nước dùng xương heo trong nồi, thêm tỏi và nêm nhẹ với muối.",
+        "Cho sundae và thịt heo chín vào, đun nhỏ lửa khoảng 8–10 phút đến khi nóng đều.",
+        "Nêm lại cho vừa khẩu vị, rắc hành lá và tiêu trước khi dùng.",
+        "Dọn nóng cùng cơm và kimchi hoặc các món ăn kèm tùy thích."
+      ],
+      "story": "Sundae-guk là súp dùng sundae, một loại dồi Hàn Quốc. Thành phần và cách nêm thay đổi theo quán và địa phương."
+    }
+  },
+  {
+    "id": "thailand",
+    "name": "Thái Lan",
+    "englishName": "Thailand",
+    "flag": "🇹🇭",
+    "region": "ĐÔNG NAM Á",
+    "continent": "Châu Á",
+    "tagline": "Chua, cay, ngọt và những loại thảo mộc tươi.",
+    "coordinates": { "lat": 13.7563, "lon": 100.5018 },
+    "beverage": {
+      "name": "Cha yen",
+      "englishName": "Thai iced tea",
+      "emoji": "🧋",
+      "note": "Trà sữa Thái đậm vị, thường dùng với đá.",
+      "story": "Cha yen thường dùng trà đen đậm, sữa đặc và đá; đây là thức uống quen thuộc ở các quán ăn Thái."
+    },
+    "description": "Ẩm thực Thái Lan nổi bật với sự đan xen của vị chua, cay, mặn và ngọt. Mì xào, món cà ri và các loại thảo mộc tạo nên những bữa ăn giàu hương thơm.",
+    "culture": "Ẩm thực Thái cân bằng chua, cay, mặn, ngọt và thường dùng thảo mộc tươi. Món ăn đường phố và món gia đình cùng tồn tại trong nhịp sống hằng ngày.",
+    "history": "Pad Thai được phổ biến rộng rãi từ giữa thế kỷ 20 như một món mì gạo dễ tiếp cận, và ngày nay có vô số biến thể theo vùng và gia đình.",
+    "flavor": { "sweet": 3, "sour": 3, "salty": 3, "bitter": 0, "spicy": 2, "umami": 3 },
+    "dish": {
+      "name": "Pad Thai",
+      "englishName": "Pad Thai",
+      "image": "download (16).jpg",
+      "photoAlt": "Pad Thai tôm với chanh xanh và gia vị ăn kèm",
+      "note": "Mì gạo xào chua ngọt, thường dùng với chanh và đậu phộng.",
+      "serves": 2,
+      "prepMinutes": 20,
+      "cookMinutes": 15,
+      "difficulty": "Dễ làm tại nhà",
+      "hotspots": [
+        { "x": 50, "y": 54, "label": "Sợi mì gạo", "text": "Bánh phở khô ngâm mềm rồi xào nhanh để sợi dai, không nát." },
+        { "x": 40, "y": 43, "label": "Tôm", "text": "Tôm xào vừa chín để giữ độ ngọt; có thể thay bằng đậu phụ." },
+        { "x": 68, "y": 70, "label": "Đậu phộng & chanh", "text": "Đậu phộng rang và chanh vắt cuối cùng tạo độ bùi và chua tươi." }
+      ],
+      "ingredients": [
+        {
+          "name": "Bánh phở khô bản nhỏ", "amount": 180, "unit": "g",
+          "english": "Dried thin rice noodles", "flavor": "Dai mềm",
+          "role": "Sợi mì là nền; cần ngâm vừa để không nát khi xào.",
+          "tip": "Ngâm nước ấm theo bao bì, không ngâm quá lâu; để ráo trước khi xào.",
+          "substitute": "Bún khô hoặc mì trứng — kết cấu sẽ khác."
+        },
+        {
+          "name": "Tôm đã bóc vỏ", "amount": 200, "unit": "g",
+          "english": "Peeled shrimp", "flavor": "Ngọt, umami",
+          "role": "Nguồn đạm chính, tạo vị ngọt cho món.",
+          "tip": "Chọn tôm tươi, săn chắc; xào vừa chín để không dai.",
+          "substitute": "Đậu phụ chiên hoặc nấm."
+        },
+        {
+          "name": "Trứng", "amount": 2, "unit": "quả",
+          "english": "Eggs", "flavor": "Béo nhẹ",
+          "role": "Trứng xào tạo độ mềm và liên kết các nguyên liệu.",
+          "tip": "Đập trứng vào chảo nóng và đảo nhanh tay.",
+          "substitute": "Đậu phụ non hoặc có thể bỏ qua."
+        },
+        {
+          "name": "Giá đỗ", "amount": 100, "unit": "g",
+          "english": "Bean sprouts", "flavor": "Tươi, giòn",
+          "role": "Thêm độ giòn và vị tươi cho món xào.",
+          "tip": "Rửa sạch, để ráo; cho vào cuối để giữ độ giòn.",
+          "substitute": "Hẹ hoặc cải thìa."
+        },
+        {
+          "name": "Nước me", "amount": 45, "unit": "ml",
+          "english": "Tamarind water", "flavor": "Chua đậm",
+          "role": "Tạo vị chua đặc trưng của Pad Thai.",
+          "tip": "Pha từ me nén với nước nóng rồi lọc bã.",
+          "substitute": "Nước chanh — chua thơm hơn nhưng khác vị."
+        },
+        {
+          "name": "Đậu phộng rang", "amount": 30, "unit": "g",
+          "english": "Roasted peanuts", "flavor": "Béo, bùi",
+          "role": "Rắc lên tạo độ giòn và hương bùi.",
+          "tip": "Rang thơm, giã sơ; bảo quản trong hộp kín.",
+          "substitute": "Hạt điều rang hoặc mè rang."
+        }
+      ],
+      "steps": [
+        "Ngâm bánh phở theo hướng dẫn trên bao bì đến khi mềm dẻo, sau đó để ráo.",
+        "Trộn nước me với nước mắm và đường theo khẩu vị để làm sốt.",
+        "Xào tôm trong chảo nóng đến khi vừa chín, đẩy sang một bên rồi đảo trứng.",
+        "Cho bánh phở và sốt vào chảo, đảo đến khi mì thấm. Thêm giá đỗ, rắc đậu phộng và dùng với chanh."
+      ],
+      "story": "Pad Thai có nhiều cách nấu và mức độ chua ngọt khác nhau; có thể thay tôm bằng đậu phụ."
+    }
+  },
+  {
+    "id": "india",
+    "name": "Ấn Độ",
+    "englishName": "India",
+    "flag": "🇮🇳",
+    "region": "NAM Á",
+    "continent": "Châu Á",
+    "tagline": "Gia vị rang thơm và những lớp hương vị vùng miền.",
+    "coordinates": { "lat": 28.6139, "lon": 77.209 },
+    "beverage": {
+      "name": "Masala chai",
+      "englishName": "Masala chai",
+      "emoji": "🫖",
+      "note": "Trà đen nấu cùng sữa và hỗn hợp gia vị.",
+      "story": "Masala chai phổ biến khắp Ấn Độ với nhiều biến thể gia vị theo vùng và từng gia đình."
+    },
+    "description": "Ẩm thực Ấn Độ trải dài qua nhiều vùng khí hậu và truyền thống. Gia vị được phối hợp linh hoạt để tạo nên món hầm, bánh mì và các món chay phong phú.",
+    "culture": "Ẩm thực Ấn Độ trải dài qua nhiều vùng khí hậu, với gia vị được rang và phối hợp theo từng món. Bữa ăn thường có cơm hoặc bánh mì, món hầm và rau.",
+    "history": "Butter chicken (murgh makhani) gắn với bếp ăn Delhi thế kỷ 20, nơi sốt cà chua, bơ và kem được dùng để làm mềm và làm giàu vị gà nướng. Công thức thay đổi nhiều giữa các nhà bếp.",
+    "flavor": { "sweet": 2, "sour": 1, "salty": 3, "bitter": 0, "spicy": 2, "umami": 3 },
+    "dish": {
+      "name": "Butter chicken",
+      "englishName": "Murgh makhani",
+      "image": "Inside the Dish 🍛 _ What Makes Butter Chicken So Rich_.jpg",
+      "photoAlt": "Butter chicken và các nguyên liệu thường dùng trong món ăn",
+      "note": "Gà nấu trong sốt cà chua, bơ và kem thơm dịu.",
+      "serves": 4,
+      "prepMinutes": 25,
+      "cookMinutes": 35,
+      "difficulty": "Dễ làm tại nhà",
+      "hotspots": [
+        { "x": 55, "y": 60, "label": "Sốt cà chua", "text": "Cà chua nghiền nấu cùng gia vị tạo nền sốt đỏ sánh." },
+        { "x": 44, "y": 48, "label": "Gà", "text": "Gà ướp sữa chua rồi áp chảo trước khi nấu trong sốt." },
+        { "x": 66, "y": 39, "label": "Bơ & kem", "text": "Bơ và kem cho vào cuối để sốt mịn và thơm dịu." }
+      ],
+      "ingredients": [
+        {
+          "name": "Thịt gà không xương", "amount": 600, "unit": "g",
+          "english": "Boneless chicken", "flavor": "Ngọt, mềm",
+          "role": "Phần đạm chính, được ướp để thấm gia vị.",
+          "tip": "Chọn đùi gà để mềm hơn; ướp ít nhất 20 phút.",
+          "substitute": "Đậu phụ cứng hoặc nấm cho bản chay."
+        },
+        {
+          "name": "Cà chua nghiền", "amount": 400, "unit": "g",
+          "english": "Tomato purée", "flavor": "Chua ngọt",
+          "role": "Nền sốt, tạo màu và vị.",
+          "tip": "Dùng cà chua chín; nấu đến khi sốt sánh lại.",
+          "substitute": "Cà chua hộp hoặc sốt cà chua, giảm đường."
+        },
+        {
+          "name": "Bơ", "amount": 40, "unit": "g",
+          "english": "Butter", "flavor": "Béo, thơm",
+          "role": "Tạo độ bóng và hương bơ đặc trưng.",
+          "tip": "Cho cuối và đun nhỏ để bơ không tách dầu.",
+          "substitute": "Ghee hoặc dầu thực vật — khác hương."
+        },
+        {
+          "name": "Kem tươi", "amount": 120, "unit": "ml",
+          "english": "Cream", "flavor": "Béo",
+          "role": "Làm sốt mịn và dịu vị cay.",
+          "tip": "Giữ nhiệt thấp, tránh đun sôi mạnh để kem không tách.",
+          "substitute": "Sữa chua nguyên chất hoặc kem dừa."
+        },
+        {
+          "name": "Sữa chua không đường", "amount": 100, "unit": "g",
+          "english": "Plain yogurt", "flavor": "Chua nhẹ",
+          "role": "Ướp gà giúp thịt mềm và thêm vị.",
+          "tip": "Chọn sữa chua đặc; ướp trong ngăn mát.",
+          "substitute": "Sữa chua Hy Lạp hoặc kem chua."
+        },
+        {
+          "name": "Garam masala", "amount": 2, "unit": "thìa cà phê",
+          "english": "Garam masala", "flavor": "Thơm ấm",
+          "role": "Gia vị kết thúc, tạo hương Ấn Độ đặc trưng.",
+          "tip": "Rang nhẹ trước khi dùng để dậy mùi.",
+          "substitute": "Bột cà ri hoặc hỗn hợp quế, đinh hương, hạt mùi."
+        }
+      ],
+      "steps": [
+        "Ướp gà với sữa chua và một nửa garam masala trong ít nhất 20 phút.",
+        "Áp chảo gà theo từng mẻ đến khi vàng mặt và chín gần tới, sau đó để riêng.",
+        "Đun cà chua nghiền với phần gia vị còn lại trong 12–15 phút. Cho bơ vào khuấy tan.",
+        "Thêm gà và kem, đun nhỏ lửa 8–10 phút đến khi gà chín hoàn toàn. Dùng với cơm hoặc bánh mì."
+      ],
+      "story": "Butter chicken thường được biết đến với tên murgh makhani. Công thức và độ béo của sốt thay đổi giữa các vùng và nhà bếp."
+    }
+  },
+  {
+    "id": "china",
+    "name": "Trung Quốc",
+    "englishName": "China",
+    "flag": "🇨🇳",
+    "region": "ĐÔNG Á",
+    "continent": "Châu Á",
+    "tagline": "Lửa lớn, hơi nước và vị cay tê của Tứ Xuyên.",
+    "coordinates": { "lat": 39.9042, "lon": 116.4074 },
+    "beverage": {
+      "name": "Trà hoa nhài",
+      "englishName": "Jasmine tea",
+      "emoji": "🌼",
+      "note": "Trà ướp hương hoa nhài, dùng nóng hoặc lạnh.",
+      "story": "Trà hoa nhài là trà xanh được ướp hương hoa nhài, phổ biến ở nhiều vùng Trung Quốc."
+    },
+    "description": "Ẩm thực Trung Quốc là tập hợp của nhiều nền ẩm thực vùng miền. Từ kỹ thuật xào lửa lớn đến cách phối hợp kết cấu, mỗi vùng tạo nên một thế giới hương vị riêng.",
+    "culture": "Trung Quốc có nhiều truyền thống ẩm thực vùng miền với kỹ thuật xào, hấp, hầm khác nhau. Cách phối kết cấu và độ cay là một phần bản sắc của từng vùng.",
+    "history": "Mapo tofu gắn với ẩm thực Tứ Xuyên, nổi bật với vị cay tê của ớt và hoa tiêu. Món này có nhiều phiên bản gia đình và nhà hàng.",
+    "flavor": { "sweet": 1, "sour": 1, "salty": 3, "bitter": 0, "spicy": 4, "umami": 4 },
+    "dish": {
+      "name": "Mapo tofu",
+      "englishName": "Mapo tofu",
+      "image": "Mapo Tofu.jpg",
+      "photoAlt": "Mapo tofu cay ăn kèm cơm trắng",
+      "note": "Đậu phụ mềm trong sốt đậm vị với ớt và đậu lên men.",
+      "serves": 3,
+      "prepMinutes": 15,
+      "cookMinutes": 20,
+      "difficulty": "Dễ làm tại nhà",
+      "hotspots": [
+        { "x": 50, "y": 60, "label": "Đậu phụ", "text": "Đậu phụ mềm được chần nhẹ để giữ khối khi nấu trong sốt." },
+        { "x": 58, "y": 44, "label": "Sốt doubanjiang", "text": "Tương đậu lên men tạo màu đỏ, vị mặn và cay sâu." },
+        { "x": 68, "y": 34, "label": "Hành lá", "text": "Hành lá rắc cuối cùng để thêm hương tươi." }
+      ],
+      "ingredients": [
+        {
+          "name": "Đậu phụ mềm", "amount": 450, "unit": "g",
+          "english": "Soft tofu", "flavor": "Mềm, nhẹ",
+          "role": "Nhân chính, hút vị sốt.",
+          "tip": "Chần trong nước muối nhẹ để đậu chắc hơn trước khi nấu.",
+          "substitute": "Đậu phụ non hoặc đậu hũ trứng."
+        },
+        {
+          "name": "Thịt heo xay", "amount": 150, "unit": "g",
+          "english": "Ground pork", "flavor": "Đậm, ngọt",
+          "role": "Tạo vị đậm và kết cấu cho sốt.",
+          "tip": "Xào tơi và nấu chín kỹ trước khi thêm nước dùng.",
+          "substitute": "Thịt bò xay hoặc nấm băm."
+        },
+        {
+          "name": "Doubanjiang", "amount": 25, "unit": "g",
+          "english": "Fermented broad-bean paste", "flavor": "Mặn, cay, umami",
+          "role": "Gia vị lõi, tạo màu đỏ và vị cay sâu.",
+          "tip": "Xào với dầu ở lửa vừa để dậy mùi thơm.",
+          "substitute": "Tương ớt trộn tương đậu — khác hương lên men."
+        },
+        {
+          "name": "Tỏi băm", "amount": 2, "unit": "tép",
+          "english": "Minced garlic", "flavor": "Cay nồng, thơm",
+          "role": "Tạo nền thơm cho sốt.",
+          "tip": "Phi thơm ở lửa nhỏ để tỏi không cháy.",
+          "substitute": "Hành tím."
+        },
+        {
+          "name": "Nước dùng", "amount": 250, "unit": "ml",
+          "english": "Broth", "flavor": "Thanh, đậm nhẹ",
+          "role": "Tạo sốt chan, giúp đậu phụ thấm vị.",
+          "tip": "Dùng nước dùng nhạt để dễ nêm.",
+          "substitute": "Nước lọc thêm chút nước tương."
+        },
+        {
+          "name": "Hành lá", "amount": 2, "unit": "cây",
+          "english": "Scallions", "flavor": "Thơm nhẹ",
+          "role": "Rắc cuối cùng để thêm hương tươi.",
+          "tip": "Cắt nhỏ, cho vào sau khi tắt bếp.",
+          "substitute": "Ngò rí."
+        }
+      ],
+      "steps": [
+        "Cắt đậu phụ thành khối vừa ăn. Phi thơm tỏi trong chảo với một ít dầu.",
+        "Thêm thịt heo xay, đảo đến khi thịt đổi màu; cho doubanjiang vào và đảo thêm một phút.",
+        "Rót nước dùng vào chảo, thêm đậu phụ và nấu liu riu 6–8 phút để thấm vị.",
+        "Nếm lại, rắc hành lá và dùng nóng với cơm. Điều chỉnh lượng doubanjiang theo độ cay mong muốn."
+      ],
+      "story": "Mapo tofu gắn với ẩm thực Tứ Xuyên, nơi vị cay tê từ ớt và hoa tiêu thường được ưa chuộng."
+    }
+  },
+  {
+    "id": "indonesia",
+    "name": "Indonesia",
+    "englishName": "Indonesia",
+    "flag": "🇮🇩",
+    "region": "ĐÔNG NAM Á",
+    "continent": "Châu Á",
+    "tagline": "Cơm chiên đậm đà và vị ngọt của kecap manis.",
+    "coordinates": { "lat": -6.2088, "lon": 106.8456 },
+    "beverage": {
+      "name": "Es teh manis",
+      "englishName": "Sweet iced tea",
+      "emoji": "🧊",
+      "note": "Trà ngọt ướp lạnh, thức uống phổ biến.",
+      "story": "Es teh manis — trà ngọt dùng với đá — là thức uống đường phố quen thuộc ở Indonesia."
+    },
+    "description": "Là quần đảo rộng lớn, Indonesia có bếp núc phong phú theo từng đảo. Cơm, gia vị, sambal và những cách chế biến địa phương là một phần quen thuộc của nhiều bữa ăn.",
+    "culture": "Là quần đảo rộng lớn, Indonesia có bếp núc khác nhau theo đảo và cộng đồng. Cơm, sambal và gia vị là những thành phần quen thuộc trong nhiều bữa ăn.",
+    "history": "Nasi goreng có nhiều phiên bản địa phương, thường được nấu từ cơm nguội và nêm bằng kecap manis. Món ăn xuất hiện từ bữa sáng đến khuya.",
+    "flavor": { "sweet": 2, "sour": 1, "salty": 3, "bitter": 0, "spicy": 2, "umami": 3 },
+    "dish": {
+      "name": "Nasi goreng",
+      "englishName": "Indonesian fried rice",
+      "image": "Indonesian Nasi Goreng.jpg",
+      "photoAlt": "Nasi goreng dùng kèm trứng ốp la và món ăn phụ",
+      "note": "Cơm chiên đậm đà, thường ăn kèm trứng và sambal.",
+      "serves": 2,
+      "prepMinutes": 15,
+      "cookMinutes": 15,
+      "difficulty": "Dễ làm tại nhà",
+      "hotspots": [
+        { "x": 50, "y": 55, "label": "Cơm chiên", "text": "Cơm nguội ráo hạt được xào lửa lớn với kecap manis để thấm đều." },
+        { "x": 62, "y": 40, "label": "Trứng ốp la", "text": "Trứng chiên riêng, đặt lên cơm khi dọn." },
+        { "x": 72, "y": 68, "label": "Dưa leo & sambal", "text": "Dưa leo và sambal ăn kèm để cân bằng vị đậm." }
+      ],
+      "ingredients": [
+        {
+          "name": "Cơm nguội", "amount": 500, "unit": "g",
+          "english": "Day-old rice", "flavor": "Bùi, tơi",
+          "role": "Cơm nguội ráo giúp hạt tơi khi chiên.",
+          "tip": "Để cơm nguội trong ngăn mát vài giờ trước khi chiên.",
+          "substitute": "Cơm mới nấu, để nguội và làm ráo."
+        },
+        {
+          "name": "Thịt gà", "amount": 200, "unit": "g",
+          "english": "Chicken", "flavor": "Ngọt, mềm",
+          "role": "Phần đạm chính của món.",
+          "tip": "Cắt miếng vừa ăn; xào chín hoàn toàn.",
+          "substitute": "Tôm hoặc đậu phụ."
+        },
+        {
+          "name": "Trứng", "amount": 2, "unit": "quả",
+          "english": "Eggs", "flavor": "Béo nhẹ",
+          "role": "Chiên ốp la để dọn kèm cơm.",
+          "tip": "Chiên riêng để lòng đỏ còn mềm nếu thích.",
+          "substitute": "Trứng luộc hoặc đậu phụ chiên."
+        },
+        {
+          "name": "Hành tím", "amount": 2, "unit": "củ",
+          "english": "Shallots", "flavor": "Thơm, ngọt",
+          "role": "Tạo nền thơm cho món chiên.",
+          "tip": "Băm mỏng và phi vàng trước khi cho cơm.",
+          "substitute": "Hành tây."
+        },
+        {
+          "name": "Kecap manis", "amount": 30, "unit": "ml",
+          "english": "Sweet soy sauce", "flavor": "Ngọt, đậm",
+          "role": "Tạo màu nâu và vị ngọt đặc trưng.",
+          "tip": "Cho từ từ vì dễ cháy; đảo trên lửa lớn.",
+          "substitute": "Nước tương trộn đường nâu."
+        },
+        {
+          "name": "Dưa leo", "amount": 100, "unit": "g",
+          "english": "Cucumber", "flavor": "Mát, tươi",
+          "role": "Ăn kèm để cân bằng vị đậm.",
+          "tip": "Rửa sạch, cắt lát khi dọn.",
+          "substitute": "Cà chua hoặc rau sống."
+        }
+      ],
+      "steps": [
+        "Băm nhỏ hành tím. Cắt thịt gà thành miếng vừa ăn và chuẩn bị cơm nguội tơi hạt.",
+        "Xào gà trong chảo nóng đến khi chín hoàn toàn, sau đó cho hành tím vào đảo thơm.",
+        "Thêm cơm và kecap manis, đảo trên lửa lớn để cơm nóng đều và thấm sốt.",
+        "Chiên trứng riêng, đặt lên phần cơm và dùng với dưa leo cùng sambal nếu thích."
+      ],
+      "story": "Nasi goreng có nhiều phiên bản gia đình và vùng miền; phần ăn có thể kết hợp nhiều loại topping."
+    }
+  },
+  {
+    "id": "malaysia",
+    "name": "Malaysia",
+    "englishName": "Malaysia",
+    "flag": "🇲🇾",
+    "region": "ĐÔNG NAM Á",
+    "continent": "Châu Á",
+    "tagline": "Cơm dừa, sambal và bàn ăn giao thoa nhiều nền văn hóa.",
+    "coordinates": { "lat": 3.139, "lon": 101.6869 },
+    "beverage": {
+      "name": "Teh tarik",
+      "englishName": "Teh tarik",
+      "emoji": "🫗",
+      "note": "Trà đen pha sữa, đánh bọt trước khi dùng.",
+      "story": "Teh tarik được rót qua lại giữa hai ca để tạo bọt và hòa quyện trà với sữa."
+    },
+    "description": "Bàn ăn Malaysia giao thoa ảnh hưởng Mã Lai, Hoa và Ấn Độ. Nước cốt dừa, lá thơm, sambal và nhiều món ăn kèm tạo nên những bữa ăn phong phú.",
+    "culture": "Bàn ăn Malaysia giao thoa ảnh hưởng Mã Lai, Hoa và Ấn Độ. Nước cốt dừa, lá thơm và sambal tạo nên những bữa ăn nhiều lớp.",
+    "history": "Nasi lemak là món ăn sáng quen thuộc, gắn với cơm nấu nước cốt dừa và sambal. Cách dọn và món ăn kèm thay đổi theo vùng và gia đình.",
+    "flavor": { "sweet": 2, "sour": 1, "salty": 3, "bitter": 0, "spicy": 3, "umami": 3 },
+    "dish": {
+      "name": "Nasi lemak",
+      "englishName": "Nasi lemak",
+      "image": "Nasi Lemak.jpg",
+      "photoAlt": "Nasi lemak với cơm, trứng, dưa leo và sambal trên lá chuối",
+      "note": "Cơm nấu nước cốt dừa dùng cùng sambal và món ăn kèm.",
+      "serves": 4,
+      "prepMinutes": 20,
+      "cookMinutes": 30,
+      "difficulty": "Dễ làm tại nhà",
+      "hotspots": [
+        { "x": 48, "y": 58, "label": "Cơm dừa", "text": "Cơm nấu cùng nước cốt dừa và một nhúm muối để thơm béo." },
+        { "x": 66, "y": 42, "label": "Sambal", "text": "Sambal cay mặn ngọt là phần không thể thiếu của món." },
+        { "x": 38, "y": 66, "label": "Trứng & dưa leo", "text": "Trứng luộc và dưa leo ăn kèm để cân bằng vị." }
+      ],
+      "ingredients": [
+        {
+          "name": "Gạo", "amount": 300, "unit": "g",
+          "english": "Rice", "flavor": "Bùi",
+          "role": "Nền của món, cần tơi và thấm hương dừa.",
+          "tip": "Vo gạo sạch; dùng gạo thơm để cơm có mùi dễ chịu.",
+          "substitute": "Gạo Jasmine hoặc gạo địa phương."
+        },
+        {
+          "name": "Nước cốt dừa", "amount": 200, "unit": "ml",
+          "english": "Coconut milk", "flavor": "Béo, thơm",
+          "role": "Làm cơm béo và thơm.",
+          "tip": "Lắc đều hộp nước cốt dừa; chọn loại không tách lớp.",
+          "substitute": "Sữa tươi thêm một chút dầu dừa."
+        },
+        {
+          "name": "Nước", "amount": 250, "unit": "ml",
+          "english": "Water", "flavor": "Trung tính",
+          "role": "Điều chỉnh độ chín và độ đặc của cơm.",
+          "tip": "Lượng nước tùy loại gạo; giảm bớt vì đã có nước cốt dừa.",
+          "substitute": "Nước dùng nhạt."
+        },
+        {
+          "name": "Trứng luộc", "amount": 4, "unit": "quả",
+          "english": "Boiled eggs", "flavor": "Béo nhẹ",
+          "role": "Món ăn kèm quen thuộc.",
+          "tip": "Luộc chín, bóc vỏ khi còn ấm để dễ bóc.",
+          "substitute": "Trứng chiên."
+        },
+        {
+          "name": "Dưa leo", "amount": 1, "unit": "quả",
+          "english": "Cucumber", "flavor": "Mát, tươi",
+          "role": "Thêm vị tươi và độ giòn.",
+          "tip": "Rửa sạch, cắt lát khi dọn.",
+          "substitute": "Cà chua."
+        },
+        {
+          "name": "Sambal", "amount": 120, "unit": "g",
+          "english": "Chili paste", "flavor": "Cay, mặn ngọt",
+          "role": "Nước sốt đặc trưng của món.",
+          "tip": "Đun nóng sambal trước khi dọn nếu muốn thơm hơn.",
+          "substitute": "Tương ớt ngọt hoặc sốt cà chua trộn ớt."
+        }
+      ],
+      "steps": [
+        "Vo gạo, cho vào nồi cùng nước cốt dừa, nước và một nhúm muối.",
+        "Nấu đến khi cơm chín theo hướng dẫn của nồi hoặc loại gạo đang dùng, rồi xới tơi.",
+        "Cắt dưa leo và bóc trứng luộc. Làm nóng sambal trước khi dọn nếu muốn.",
+        "Chia cơm ra đĩa, dùng kèm trứng, dưa leo và sambal. Có thể thêm cá cơm rang hoặc đậu phộng."
+      ],
+      "story": "Nasi lemak thường được dùng với nhiều món ăn kèm; thành phần cụ thể có thể khác nhau theo sở thích và địa phương."
+    }
+  },
+  {
+    "id": "singapore",
+    "name": "Singapore",
+    "englishName": "Singapore",
+    "flag": "🇸🇬",
+    "region": "ĐÔNG NAM Á",
+    "continent": "Châu Á",
+    "tagline": "Hải sản sốt cay và văn hóa ăn uống giao thoa.",
+    "coordinates": { "lat": 1.3521, "lon": 103.8198 },
+    "beverage": {
+      "name": "Kopi",
+      "englishName": "Kopi",
+      "emoji": "☕",
+      "note": "Cà phê rang đậm, thường pha cùng sữa đặc.",
+      "story": "Kopi là cách gọi cà phê trong các quán kopitiam của Singapore, thường pha với sữa đặc."
+    },
+    "description": "Văn hóa ẩm thực Singapore phản ánh sự gặp gỡ của nhiều cộng đồng. Những khu ẩm thực bình dân và món ăn giao thoa là một phần sống động của thành phố.",
+    "culture": "Ẩm thực Singapore phản ánh sự gặp gỡ của nhiều cộng đồng, với các khu ăn uống bình dân là trung tâm đời sống ẩm thực.",
+    "history": "Chilli crab là món hải sản nổi tiếng gắn với các quán hải sản Singapore từ thế kỷ 20. Độ cay và độ sánh của sốt khác nhau giữa các nhà hàng.",
+    "flavor": { "sweet": 3, "sour": 2, "salty": 3, "bitter": 0, "spicy": 3, "umami": 4 },
+    "dish": {
+      "name": "Chilli crab",
+      "englishName": "Singapore chilli crab",
+      "image": "Singapore Chili Crab.jpg",
+      "photoAlt": "Cua sốt ớt Singapore ăn kèm bánh bao chiên",
+      "note": "Cua sốt cà chua cay ngọt, dùng cùng bánh bao chiên.",
+      "serves": 3,
+      "prepMinutes": 25,
+      "cookMinutes": 25,
+      "difficulty": "Trung bình",
+      "hotspots": [
+        { "x": 52, "y": 52, "label": "Sốt ớt cà", "text": "Sốt cà chua và tương ớt được nấu đến khi sánh, thêm trứng để mịn." },
+        { "x": 42, "y": 40, "label": "Thịt cua", "text": "Cua được đảo trong sốt và nấu chín hoàn toàn trước khi dọn." },
+        { "x": 70, "y": 70, "label": "Bánh bao chiên", "text": "Bánh bao mantou chiên dùng để chấm sốt cua." }
+      ],
+      "ingredients": [
+        {
+          "name": "Cua làm sạch", "amount": 1, "unit": "kg",
+          "english": "Cleaned crab", "flavor": "Ngọt, đậm",
+          "role": "Nhân chính của món.",
+          "tip": "Mua cua tươi sống, làm sạch và nấu chín hoàn toàn trước khi ăn.",
+          "substitute": "Tôm lớn hoặc ghẹ — thời gian nấu sẽ khác."
+        },
+        {
+          "name": "Cà chua nghiền", "amount": 250, "unit": "g",
+          "english": "Tomato purée", "flavor": "Chua ngọt",
+          "role": "Nền sốt, tạo màu và vị.",
+          "tip": "Nấu đến khi sốt sánh trước khi cho cua vào.",
+          "substitute": "Sốt cà chua đóng hộp."
+        },
+        {
+          "name": "Tương ớt", "amount": 30, "unit": "g",
+          "english": "Chili sauce", "flavor": "Cay, ngọt",
+          "role": "Tạo độ cay và màu cho sốt.",
+          "tip": "Điều chỉnh lượng theo độ cay mong muốn.",
+          "substitute": "Ớt tươi xay hoặc sốt ớt khác."
+        },
+        {
+          "name": "Tỏi băm", "amount": 3, "unit": "tép",
+          "english": "Minced garlic", "flavor": "Cay nồng, thơm",
+          "role": "Tạo nền thơm cho sốt.",
+          "tip": "Phi thơm ở lửa vừa, tránh cháy.",
+          "substitute": "Hành tím."
+        },
+        {
+          "name": "Trứng", "amount": 1, "unit": "quả",
+          "english": "Egg", "flavor": "Béo",
+          "role": "Đánh tan, rưới cuối để sốt sánh và mịn.",
+          "tip": "Rưới từ từ trong khi khuấy nhẹ để trứng không vón.",
+          "substitute": "Bột năng pha nước — kết cấu khác."
+        },
+        {
+          "name": "Bánh bao mantou", "amount": 6, "unit": "cái",
+          "english": "Mantou buns", "flavor": "Mềm, ngọt nhẹ",
+          "role": "Dùng chấm sốt.",
+          "tip": "Chiên áp chảo đến khi vàng mặt.",
+          "substitute": "Bánh mì hoặc cơm."
+        }
+      ],
+      "steps": [
+        "Làm nóng dầu trong chảo sâu, phi thơm tỏi rồi thêm cà chua nghiền và tương ớt.",
+        "Cho cua vào, đảo đều để phủ sốt. Đậy nắp và nấu đến khi cua chín hoàn toàn.",
+        "Nêm sốt theo khẩu vị. Đánh trứng rồi rưới từ từ vào chảo, khuấy nhẹ cho sốt sánh.",
+        "Dọn cua nóng cùng bánh bao mantou. Với cua sống, luôn kiểm tra thịt đã chín hoàn toàn trước khi ăn."
+      ],
+      "story": "Chilli crab là món cua sốt nổi tiếng ở Singapore. Công thức sốt và độ cay thay đổi giữa các nhà hàng."
+    }
+  },
+  {
+    "id": "lebanon",
+    "name": "Li-băng",
+    "englishName": "Lebanon",
+    "flag": "🇱🇧",
+    "region": "TÂY Á",
+    "continent": "Tây Á",
+    "tagline": "Rau thơm, sữa chua và bánh mì dẹt của vùng Levant.",
+    "coordinates": { "lat": 33.8938, "lon": 35.5018 },
+    "beverage": {
+      "name": "Jallab",
+      "englishName": "Jallab",
+      "emoji": "🍹",
+      "note": "Thức uống mát từ mật chà là, nước hoa hồng và đá.",
+      "story": "Jallab thường được làm từ mật chà là hoặc mật nho, thêm nước hoa hồng và dùng với đá."
+    },
+    "description": "Ẩm thực Levant thường kết hợp rau thơm, gia vị, bánh mì và các món ăn dùng chung. Shawarma là một trong những món ăn đường phố quen thuộc của khu vực.",
+    "culture": "Ẩm thực Levant thường chia sẻ nhiều món trên bàn, dùng rau thơm, gia vị, sữa chua và bánh mì dẹt.",
+    "history": "Shawarma có nguồn gốc từ khu vực Levant và được phổ biến rộng khắp; cách ướp và loại bánh cuốn thay đổi theo địa phương. Tấm ảnh là ảnh tham khảo.",
+    "flavor": { "sweet": 1, "sour": 2, "salty": 3, "bitter": 0, "spicy": 1, "umami": 3 },
+    "dish": {
+      "name": "Chicken shawarma",
+      "englishName": "Chicken shawarma wrap",
+      "image": "Chicken Shawarma Wraps.jpg",
+      "photoAlt": "Bánh mì pita cuốn gà shawarma, rau thơm và rau củ",
+      "note": "Gà tẩm gia vị ăn cùng bánh mì dẹt, rau và sốt.",
+      "serves": 4,
+      "prepMinutes": 25,
+      "cookMinutes": 20,
+      "difficulty": "Dễ làm tại nhà",
+      "hotspots": [
+        { "x": 50, "y": 50, "label": "Gà ướp", "text": "Đùi gà ướp sữa chua, chanh và gia vị rồi nướng hoặc áp chảo." },
+        { "x": 62, "y": 62, "label": "Sốt sữa chua", "text": "Sốt sữa chua làm dịu vị và giữ nhân ẩm." },
+        { "x": 38, "y": 62, "label": "Rau & pita", "text": "Cà chua, dưa leo và bánh pita ấm tạo độ tươi và giòn." }
+      ],
+      "ingredients": [
+        {
+          "name": "Đùi gà rút xương", "amount": 600, "unit": "g",
+          "english": "Boneless chicken thighs", "flavor": "Ngọt, mềm",
+          "role": "Thịt chính, ướp gia vị trước khi nấu.",
+          "tip": "Dùng đùi gà để mọng nước; ướp ít nhất 20 phút.",
+          "substitute": "Ức gà (khô hơn) hoặc đậu phụ."
+        },
+        {
+          "name": "Sữa chua không đường", "amount": 100, "unit": "g",
+          "english": "Plain yogurt", "flavor": "Chua nhẹ",
+          "role": "Ướp gà và làm sốt.",
+          "tip": "Chọn sữa chua đặc; giữ lạnh khi ướp.",
+          "substitute": "Sữa chua Hy Lạp hoặc kem chua."
+        },
+        {
+          "name": "Nước cốt chanh", "amount": 30, "unit": "ml",
+          "english": "Lemon juice", "flavor": "Chua tươi",
+          "role": "Làm mềm thịt và thêm vị chua.",
+          "tip": "Vắt chanh trước khi dùng để giữ hương tươi.",
+          "substitute": "Giấm táo pha loãng."
+        },
+        {
+          "name": "Bột thì là", "amount": 5, "unit": "g",
+          "english": "Ground cumin", "flavor": "Thơm ấm",
+          "role": "Gia vị đặc trưng của shawarma.",
+          "tip": "Rang nhẹ hạt thì là rồi xay để thơm hơn.",
+          "substitute": "Bột cà ri hoặc hỗn hợp gia vị Trung Đông."
+        },
+        {
+          "name": "Bánh mì pita", "amount": 4, "unit": "cái",
+          "english": "Pita bread", "flavor": "Mềm, thơm lúa",
+          "role": "Vỏ cuốn món ăn.",
+          "tip": "Làm ấm bánh trước khi cuộn để dễ gấp.",
+          "substitute": "Bánh mì dẹt hoặc tortilla."
+        },
+        {
+          "name": "Cà chua và dưa leo", "amount": 250, "unit": "g",
+          "english": "Tomato and cucumber", "flavor": "Tươi, mát",
+          "role": "Nhân rau tạo độ tươi và giòn.",
+          "tip": "Cắt nhỏ, để ráo nước trước khi cuốn.",
+          "substitute": "Xà lách, hành tây hoặc củ cải."
+        }
+      ],
+      "steps": [
+        "Trộn sữa chua, nước cốt chanh, thì là, tỏi và muối. Ướp gà tối thiểu 20 phút.",
+        "Nướng hoặc áp chảo gà ở lửa vừa đến khi chín hoàn toàn và vàng cạnh.",
+        "Để gà nghỉ vài phút rồi thái lát. Làm ấm bánh pita.",
+        "Cho gà, cà chua, dưa leo và sốt vào bánh pita, cuộn lại và dùng ngay."
+      ],
+      "story": "Shawarma được phổ biến khắp vùng Levant và có nhiều biến thể. Tấm ảnh này là ảnh món ăn tham khảo, không khẳng định nguồn gốc riêng của món."
+    }
+  }
+]
