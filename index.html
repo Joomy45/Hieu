@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff0f6">
+    <meta name="description" content="World Cuisine — khám phá văn hóa ẩm thực qua món ăn, đồ uống, nguyên liệu và công thức của 10 điểm đến, cùng trợ lý Mochi.">
+    <meta name="robots" content="index,follow">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="World Cuisine 3D">
+    <meta property="og:locale" content="vi_VN">
+    <meta property="og:title" content="World Cuisine — Khám phá thế giới qua hương vị">
+    <meta property="og:description" content="Một hành tinh, vạn hương vị. Khám phá món ăn, đồ uống, nguyên liệu và câu chuyện ẩm thực của 10 điểm đến.">
+    <meta property="og:image" content="assets/images/foods/download (12).jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>World Cuisine — Đi ăn nhaaaaa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "World Cuisine 3D",
+        "alternateName": "World Cuisine",
+        "description": "Pùng nổ vị giác.",
+        "inLanguage": "vi-VN"
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Vào vấn đề</a>
+    <div class="dream-decor" aria-hidden="true">
+      <span class="dream-heart heart-one">♡</span>
+      <span class="dream-heart heart-two">✦</span>
+      <span class="dream-heart heart-three">♡</span>
+      <span class="dream-cloud cloud-one"></span>
+      <span class="dream-cloud cloud-two"></span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#/" aria-label="World Cuisine — Trang chủ">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span>WORLD <b>CUISINE</b></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Mở menu">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Điều hướng chính">
+        <a href="#/">Trang chủ</a>
+        <a href="#/countries">Điểm đến</a>
+        <a href="#/discover">Khám phá <img class="nav-kitty" src="assets/images/mascot/chibi_cat_chef_00004_.png" alt="" aria-hidden="true"></a>
+        <a href="#/passport">Hộ chiếu</a>
+        <button class="nav-collection" id="open-collection" type="button">♡ <span>Tủ món ăn</span><span class="favorite-count" id="favorite-count">0</span></button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="view" data-view="home" id="home-view">
+        <section class="hero" id="top">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Ăn ngon chóng nhớn nhé</p>
+            <h1>Khám phá thế giới<br><em>qua hương vị.</em></h1>
+            <p class="hero-intro">Đi qua văn hóa, nếm thử món ăn biểu tượng và lắng nghe câu chuyện phía sau mỗi miếng ngon — cùng Mochi, người bạn đầu bếp nhỏ xíu.</p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#/countries">Khám phá thế giới <span aria-hidden="true">↗</span></a>
+              <button class="text-link text-link-button" type="button" data-action="scroll-to" data-target="#dish-of-day">Món ăn hôm nay <span aria-hidden="true">↓</span></button>
+            </div>
+            <div class="hero-note"><span class="note-dot"></span><span>Quả đỉnh giồi tình yêu</span><span class="note-separator">·</span><span>từ Việt Nam đến Li-băng</span></div>
+            <div class="mochi-tag-wrapper" style="margin-top: 16px;">
+              <button class="mascot-card mascot-idle" id="mochi-initial-card" type="button" aria-label="Thẻ Mochi đồng hành">
+                <img src="assets/images/mascot/chibi_cat_chef_00004_.png" alt="">
+                <span class="mascot-copy"><strong>Mochi</strong><span>Đầu bếp đồng hành</span></span>
+                <span class="mascot-hi" aria-hidden="true">Hi!</span>
+              </button>
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Quả địa cầu 3D với các điểm đến ẩm thực">
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <span class="orbit-spark spark-one" aria-hidden="true">✳</span>
+            <span class="orbit-spark spark-two" aria-hidden="true">✦</span>
+            <span class="orbit-spark spark-three" aria-hidden="true">✧</span>
+            <div class="globe-wrap">
+              <canvas id="globe" tabindex="0" aria-label="Quả địa cầu 3D. Kéo hoặc dùng phím mũi tên để xoay, cuộn để phóng to. Chọn quốc gia bằng các nút bên dưới."></canvas>
+              <div class="globe-fallback" id="globe-fallback">
+                <span class="fallback-globe" aria-hidden="true">◎</span>
+                <span>Đang bay...</span>
+              </div>
+              <span class="globe-tooltip" id="globe-tooltip" role="status" aria-hidden="true"></span>
+            </div>
+            <div class="globe-caption"><span class="caption-pulse"></span> QUẢ ĐỊA CẦU ẨM THỰC <span>·</span> KÉO ĐỂ XOAY</div>
+            <div class="floating-label label-vietnam"><span>🇻🇳</span> Việt Nam</div>
+            <div class="floating-label label-japan"><span>🇯🇵</span> Nhật Bản</div>
+          </div>
+        </section>
+
+        <section class="destination-section section-shell" id="destinations">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> MỞ BẢN ĐỒ, CHỌN HƯƠNG VỊ</p>
+              <h2>Chuyến đi bắt đầu <em>từ đây.</em><span class="kitty-heading-decoration kitty-peeking" aria-hidden="true"><img src="assets/images/mascot/chibi_cat_chef_00004_.png" alt=""></span></h2>
+            </div>
+            <p class="section-aside">Chạm vào một điểm đến trên địa cầu hoặc chọn quốc gia bên dưới. Mỗi hồ sơ là một bài biên tập riêng: văn hóa, món ăn, nguyên liệu và công thức.</p>
+          </div>
+          <div class="destination-tools">
+            <div class="country-pills" id="country-pills" aria-label="Chọn quốc gia"></div>
+            <span class="map-hint"><span class="hint-ring"></span> Chọn một điểm sáng trên địa cầu</span>
+          </div>
+          <article class="country-feature" id="country-feature" aria-live="polite">
+            <div class="feature-photo-wrap">
+              <img class="feature-photo" id="feature-photo" src="" alt="">
+              <span class="photo-caption" id="photo-caption"></span>
+              <span class="photo-index" id="photo-index"></span>
+              <button class="photo-expand" id="view-food-photo" type="button" aria-label="Mở ảnh món ăn toàn màn hình">Xem ảnh lớn <span aria-hidden="true">⤢</span></button>
+            </div>
+            <div class="feature-copy">
+              <div class="feature-topline"><span id="feature-region"></span><span class="feature-flag" id="feature-flag"></span></div>
+              <h3 id="feature-name"></h3>
+              <p class="feature-description" id="feature-description"></p>
+              <div class="signature-dish">
+                <span class="signature-label">HƯƠNG VỊ ĐẶC TRƯNG</span>
+                <strong id="feature-dish"></strong>
+                <span id="feature-dish-note"></span>
+              </div>
+              <div class="signature-drink">
+                <span class="signature-label">NHẤP MỘT NGỤM BẢN ĐỊA</span>
+                <strong id="feature-drink"></strong>
+                <span id="feature-drink-note"></span>
+              </div>
+              <div class="feature-actions">
+                <a class="button button-dark" id="view-country-dish" href="#/countries">Mở hồ sơ quốc gia <span aria-hidden="true">↗</span></a>
+                <button class="icon-button" id="favorite-country" type="button" aria-label="Lưu món ăn yêu thích" aria-pressed="false">♡</button>
+              </div>
+            </div>
+          </article>
+          <div class="destination-rail-wrap">
+            <div class="rail-heading"><span>Tiếp tục hành trình</span><span class="rail-hint">kéo ngang để xem</span></div>
+            <div class="destination-rail" id="destination-rail" aria-label="Các điểm đến khác"></div>
+          </div>
+          <div class="destination-foot"><span>01 — 10</span><span class="destination-rule"></span><span>CHÂU Á &amp; TÂY Á · HÀNH TRÌNH ĐẦU TIÊN</span></div>
+        </section>
+
+        <section class="dotd-section" id="dish-of-day">
+          <div class="section-shell" id="dotd-content"></div>
+        </section>
+
+        <section class="dishes-section" id="dishes">
+          <div class="section-shell">
+            <div class="section-heading dishes-heading">
+              <div>
+                <p class="eyebrow"><span class="eyebrow-line"></span> MANG THẾ GIỚI ĐẾN BÀN ĂN</p>
+                <h2>Những món ăn <em>kể chuyện.</em><span class="kitty-heading-decoration kitty-sitting" aria-hidden="true"><img src="assets/images/mascot/chibi_cat_chef_00004_.png" alt=""></span></h2>
+              </div>
+              <p class="section-aside">Từ tô phở nghi ngút khói đến đĩa nasi lemak thơm béo — hãy gặp những hương vị làm nên bản sắc mỗi vùng đất.</p>
+            </div>
+            <div class="dish-grid" id="dish-grid"></div>
+            <div class="more-dishes"><span>Mười điểm đến. Mười câu chuyện riêng.</span><span class="kitty-divider" aria-hidden="true"><img src="assets/images/mascot/chibi_cat_chef_00004_.png" alt=""></span><a href="#/countries">Xem tất cả điểm đến <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </section>
+
+        <section class="story-section section-shell" id="about">
+          <div class="story-image">
+            <img src="assets/images/foods/download%20(12).jpg" alt="Các nguyên liệu phở Việt Nam được sắp xếp thành từng lớp" loading="lazy" decoding="async">
+            <span class="story-stamp">ĂN<br>ĐỂ HIỂU</span>
+          </div>
+          <div class="story-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> KHÔNG CHỈ LÀ MỘT CÔNG THỨC</p>
+            <h2>Hương vị là<br><em>một cách kể chuyện.</em><span class="kitty-heading-decoration kitty-hanging" aria-hidden="true"><img src="assets/images/mascot/chibi_cat_chef_00004_.png" alt=""></span></h2>
+            <p>Một món ăn mang theo nguyên liệu của vùng đất, nhịp sống của con người và những ký ức được truyền qua căn bếp. World Cuisine đưa những câu chuyện ấy đến gần bạn hơn — từng hành trình, từng món ăn.</p>
+            <a class="text-link" href="#/discover">Khám phá câu chuyện ẩm thực <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="story-quote"><span aria-hidden="true">“</span><p>Đi xa nhất đôi khi bắt đầu từ một chiếc bàn ăn.</p><span>— MOCHI, ĐẦU BẾP DU HÀNH</span></div>
+        </section>
+
+        <section class="story-strip section-shell" aria-labelledby="story-strip-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> BIÊN TẬP · CÂU CHUYỆN</p>
+              <h2 id="story-strip-title">Ba lát cắt <em>ẩm thực.</em></h2>
+            </div>
+            <p class="section-aside">Những ghi chép ngắn về nhịp sống, kỹ thuật nấu và cách một món ăn trở thành ký ức chung.</p>
+          </div>
+          <div class="story-cards">
+            <a class="story-card" href="#/countries/japan">
+              <img src="assets/images/foods/download%20(13).jpg" alt="Đĩa sushi Nhật Bản nhiều màu sắc" loading="lazy" decoding="async">
+              <span class="story-card-tag">NHẬT BẢN</span>
+              <h3>Mùa vụ trên một chiếc đĩa</h3>
+              <p>Cơm giấm, hải sản và cách trình bày kể câu chuyện về mùa vụ và sự chỉn chu trong bếp Nhật.</p>
+              <span class="story-card-link">Đọc hồ sơ <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="story-card" href="#/countries/china">
+              <img src="assets/images/foods/Mapo%20Tofu.jpg" alt="Mapo tofu Tứ Xuyên trong chảo" loading="lazy" decoding="async">
+              <span class="story-card-tag">TRUNG QUỐC</span>
+              <h3>Lửa lớn và hơi nước</h3>
+              <p>Kỹ thuật xào ở lửa lớn tạo ra lớp khói thơm đặc trưng — và vị cay tê của hoa tiêu Tứ Xuyên.</p>
+              <span class="story-card-link">Đọc hồ sơ <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="story-card" href="#/countries/lebanon">
+              <img src="assets/images/foods/Chicken%20Shawarma%20Wraps.jpg" alt="Bánh pita cuốn gà shawarma" loading="lazy" decoding="async">
+              <span class="story-card-tag">LI-BĂNG</span>
+              <h3>Bánh mì ăng nhăng nhăng</h3>
+              <p>Những món ăn dùng chung, rau thơm và sữa chua kể câu chuyện của bàn ăn Levant.</p>
+              <span class="story-card-link">Đọc hồ sơ <span aria-hidden="true">↗</span></span>
+            </a>
+          </div>
+        </section>
+
+        <section class="passport-preview section-shell" id="passport-preview" aria-labelledby="passport-preview-title">
+          <div class="passport-preview-inner" id="passport-preview-content"></div>
+        </section>
+      </div>
+
+      <div class="view" data-view="countries" id="countries-view" hidden></div>
+      <div class="view" data-view="country" id="country-view" hidden></div>
+      <div class="view" data-view="discover" id="discover-view" hidden></div>
+      <div class="view" data-view="passport" id="passport-view" hidden></div>
+      <div class="view" data-view="cookbook" id="cookbook-view" hidden></div>
+    </main>
+
+    <footer class="site-footer premium-footer">
+      <div class="footer-main section-shell">
+        <div class="footer-brand-col">
+          <a class="brand footer-brand" href="#/"><span class="brand-mark" aria-hidden="true">W</span><span>WORLD <b>CUISINE</b></span></a>
+          <p class="footer-tagline">One planet. Thousands of flavors.</p>
+          <p class="footer-note">Khám phá văn hóa ẩm thực qua món ăn, đồ uống, nguyên liệu và công thức.</p>
+          <img class="footer-kitty" src="assets/images/mascot/chibi_cat_chef_00004_.png" alt="" aria-hidden="true" loading="lazy">
+        </div>
+        <nav class="footer-nav" aria-label="Liên kết chân trang">
+          <h3>Hành trình</h3>
+          <a href="#/">Trang chủ</a>
+          <a href="#/countries">Tất cả điểm đến</a>
+          <a href="#/discover">Khám phá &amp; trắc nghiệm</a>
+          <a href="#/passport">Hộ chiếu ẩm thực</a>
+          <a href="#/cookbook">Tủ món ăn</a>
+        </nav>
+        <nav class="footer-nav" aria-label="Điểm đến nổi bật">
+          <h3>Điểm đến</h3>
+          <div id="footer-destinations" class="footer-destinations"></div>
+        </nav>
+        <div class="footer-news">
+          <h3>Nhận câu chuyện mới</h3>
+          <p>Một ghi chép ẩm thực mỗi tháng. Bản mẫu lưu email trên thiết bị này, chưa gửi lên máy chủ.</p>
+          <form id="newsletter-form" novalidate>
+            <label class="sr-only" for="newsletter-email">Email của bạn</label>
+            <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="email@example.com" required>
+            <button type="submit" class="button button-dark">Đăng ký</button>
+          </form>
+          <p class="newsletter-status" id="newsletter-status" role="status"></p>
+        </div>
+      </div>
+      <div class="footer-bottom section-shell">
+        <span>© 2026 World Cuisine · Không phận sự nên không có cửa.</span>
+        <span class="footer-credit">Ảnh món ăn do chủ dự án cung cấp · Mascot Mochi</span>
+        <a href="#top">Lên đầu trang ↑</a>
+      </div>
+    </footer>
+
+    <dialog class="food-viewer" id="food-viewer" aria-labelledby="food-viewer-title">
+      <div class="food-viewer-layout" id="food-viewer-layout">
+        <button class="dialog-close viewer-close" id="close-food-viewer" type="button" aria-label="Đóng trình xem món ăn">×</button>
+        <section class="food-viewer-visual">
+          <div class="food-viewer-stage" id="food-viewer-stage" aria-label="Ảnh món ăn. Phóng to để kéo xem chi tiết.">
+            <img id="food-viewer-image" src="" alt="">
+            <span class="food-viewer-badge" id="food-viewer-badge">ẢNH TĨNH · 1 GÓC</span>
+            <span class="food-viewer-caption" id="food-viewer-caption"></span>
+            <div class="food-viewer-hotspots" id="food-viewer-hotspots"></div>
+          </div>
+          <div class="food-viewer-controls" aria-label="Điều khiển ảnh">
+            <button type="button" data-viewer-zoom="out" aria-label="Thu nhỏ ảnh">−</button>
+            <span id="food-viewer-zoom-level" aria-live="polite">100%</span>
+            <button type="button" data-viewer-zoom="in" aria-label="Phóng to ảnh">+</button>
+            <button type="button" data-viewer-reset>Khôi phục góc nhìn</button>
+            <button type="button" id="food-viewer-fullscreen">Toàn màn hình</button>
+          </div>
+          <p class="food-viewer-hint" id="food-viewer-hint">Ảnh hiện có là một góc chụp; chưa có ảnh đa góc hoặc mô hình 3D cho món này.</p>
+        </section>
+        <aside class="food-viewer-info">
+          <p class="eyebrow"><span class="eyebrow-line"></span> GÓC NHÌN ẨM THỰC</p>
+          <h2 id="food-viewer-title"></h2>
+          <p class="food-viewer-country" id="food-viewer-country"></p>
+          <p class="food-viewer-story" id="food-viewer-story"></p>
+          <div class="viewer-mode-card">
+            <span class="viewer-mode-icon" aria-hidden="true">360°</span>
+            <div><strong id="food-viewer-mode">Ảnh tĩnh · một góc</strong><span id="food-viewer-mode-detail">Không giả lập xoay khi thiếu dữ liệu nhiều góc.</span></div>
+          </div>
+          <h3>Điểm đáng chú ý</h3>
+          <ul class="food-viewer-hotspot-list" id="food-viewer-hotspot-list"></ul>
+          <h3>Nguyên liệu</h3>
+          <ul class="food-viewer-ingredients" id="food-viewer-ingredients"></ul>
+        </aside>
+      </div>
+    </dialog>
+
+    <dialog class="recipe-dialog" id="recipe-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" id="close-recipe" type="button" aria-label="Đóng công thức">×</button>
+      <div class="dialog-content" id="dialog-content"></div>
+    </dialog>
+    <dialog class="collection-dialog" id="collection-dialog" aria-labelledby="collection-title">
+      <button class="dialog-close" id="close-collection" type="button" aria-label="Đóng tủ món ăn">×</button>
+      <div class="collection-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> GÓC NHỎ CỦA BẠN</p>
+        <h2 id="collection-title">Tủ món ăn <em>yêu thích.</em></h2>
+        <p class="collection-note">Món bạn lưu sẽ được giữ trên thiết bị này. <a class="inline-link" href="#/cookbook">Mở trang tủ món ăn</a></p>
+        <div id="collection-list"></div>
+      </div>
+    </dialog>
+
+    <section class="cook-mode" id="cook-mode" role="dialog" aria-modal="true" aria-labelledby="cook-title" aria-describedby="cook-step-text" aria-hidden="true">
+      <header class="cook-top">
+        <div class="cook-heading">
+          <p class="cook-kicker" id="cook-kicker">CHẾ ĐỘ NẤU ĂN</p>
+          <h2 id="cook-title">Đang nấu…</h2>
+        </div>
+        <div class="cook-progress" aria-hidden="true"><span id="cook-progress-bar"></span></div>
+        <button class="cook-close" id="cook-close" type="button">Thoát chế độ nấu</button>
+      </header>
+      <div class="cook-body">
+        <aside class="cook-side" aria-label="Nguyên liệu và khẩu phần">
+          <div class="cook-side-head">
+            <h3>Nguyên liệu</h3>
+            <div class="cook-servings">
+              <button type="button" data-action="cook-serving" data-delta="-1" aria-label="Giảm khẩu phần">−</button>
+              <strong><span id="cook-serving-count">4</span> phần</strong>
+              <button type="button" data-action="cook-serving" data-delta="1" aria-label="Tăng khẩu phần">+</button>
+            </div>
+          </div>
+          <ul class="cook-ingredients" id="cook-ingredients"></ul>
+          <p class="cook-side-note">Đánh dấu nguyên liệu đã chuẩn bị. Số lượng tự tính lại theo khẩu phần.</p>
+        </aside>
+        <div class="cook-main">
+          <div class="cook-step-meta">
+            <span id="cook-step-count">Bước 1 / 4</span>
+            <span id="cook-step-dish"></span>
+          </div>
+          <h3 class="cook-step-text" id="cook-step-text"></h3>
+          <div class="cook-timer" aria-label="Hẹn giờ nấu ăn">
+            <div class="cook-timer-display" id="cook-timer-display" aria-live="polite">05:00</div>
+            <div class="cook-timer-actions">
+              <button type="button" data-action="cook-timer" data-mode="toggle" id="cook-timer-toggle">Bắt đầu</button>
+              <button type="button" data-action="cook-timer" data-mode="add">+1 phút</button>
+              <button type="button" data-action="cook-timer" data-mode="reset">Đặt lại</button>
+              <button type="button" data-action="cook-sound" id="cook-sound-toggle" aria-pressed="false">Âm thanh: tắt</button>
+            </div>
+            <p class="cook-timer-note" id="cook-timer-note">Hẹn giờ tùy chọn cho bước đang làm. Âm thanh chỉ phát khi bạn bật.</p>
+          </div>
+          <div class="cook-nav">
+            <button type="button" class="cook-nav-button" data-action="cook-step" data-step="-1">← Bước trước</button>
+            <div class="cook-dots" id="cook-dots" aria-hidden="true"></div>
+            <button type="button" class="cook-nav-button cook-nav-next" data-action="cook-step" data-step="1">Bước tiếp →</button>
+          </div>
+          <button type="button" class="cook-finish" data-action="cook-complete" id="cook-finish">Hoàn thành món ăn</button>
+        </div>
+      </div>
+      <div class="cook-complete-panel" id="cook-complete-panel" hidden>
+        <img src="assets/images/mascot/chibi_cat_chef_00004_.png" alt="">
+        <p class="eyebrow"><span class="eyebrow-line"></span> HOÀN THÀNH</p>
+        <h3 id="cook-complete-title">Món ăn đã sẵn sàng!</h3>
+        <p id="cook-complete-text"></p>
+        <div class="cook-complete-actions">
+          <button type="button" class="button button-dark" data-action="cook-exit">Xem lại hồ sơ</button>
+          <button type="button" class="text-link text-link-button" data-action="cook-exit">Đóng</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="assistant-dock">
+      <button class="assistant-toggle" id="assistant-toggle" type="button" data-action="assistant-toggle" aria-expanded="false" aria-controls="assistant-panel">
+        <img src="assets/images/mascot/chibi_cat_chef_00004_.png" alt="" aria-hidden="true">
+        <span>Hỏi Mochi</span>
+      </button>
+      <aside class="assistant-panel" id="assistant-panel" aria-label="Trợ lý nấu ăn" aria-hidden="true">
+        <header class="assistant-head">
+          <div><span class="assistant-dot"></span><strong>Trợ lý bếp Mochi</strong><span class="assistant-tag">Dữ liệu công thức</span></div>
+          <button type="button" id="assistant-close" data-action="assistant-toggle" aria-label="Đóng trợ lý">×</button>
+        </header>
+        <p class="assistant-context" id="assistant-context">Chọn một món ăn để Mochi trả lời theo dữ liệu công thức.</p>
+        <div class="assistant-messages" id="assistant-messages" aria-live="polite"></div>
+        <div class="assistant-chips" id="assistant-chips"></div>
+        <form class="assistant-form" id="assistant-form">
+          <label class="sr-only" for="assistant-input">Câu hỏi cho Mochi</label>
+          <input id="assistant-input" type="text" autocomplete="off" placeholder="Ví dụ: thay sốt me bằng gì?">
+          <button type="submit">Gửi</button>
+        </form>
+        <div class="assistant-ai-note" id="assistant-ai-note"></div>
+      </aside>
+    </div>
+
+    <div class="travel-overlay" id="travel-overlay" role="dialog" aria-modal="true" aria-labelledby="travel-title" aria-describedby="travel-message" aria-hidden="true">
+      <div class="travel-cloud travel-cloud-one"></div>
+      <div class="travel-cloud travel-cloud-two"></div>
+      <div class="travel-speedlines" aria-hidden="true"></div>
+      <div class="travel-content">
+        <div class="travel-kitty"><img src="assets/images/mascot/chibi_cat_chef_00004_.png" alt=""></div>
+        <p class="travel-eyebrow" id="travel-eyebrow">CHUẨN BỊ CẤT CÁNH</p>
+        <h2 id="travel-title">Đang đến…</h2>
+        <p class="travel-message" id="travel-message">Mochi đang tìm đường đến hương vị mới.</p>
+        <div class="travel-progress" aria-hidden="true"><span></span></div>
+        <button class="travel-cancel" id="cancel-travel" type="button">Ở lại đây</button>
+      </div>
+    </div>
+    <span class="cursor-heart" id="cursor-heart" aria-hidden="true">♡</span>
+    <div class="loading-screen" id="loading-screen" role="status" aria-live="polite">
+      <img src="assets/images/mascot/chibi_cat_chef_00004_.png" alt="">
+      <span>Đang chuẩn bị chuyến đi của bạn...</span>
+      <i aria-hidden="true"></i>
+    </div>
+    <script type="module" src="app.js"></script>
+    <script>
+      window.addEventListener('load', () => {
+        setTimeout(() => {
+          const loader = document.getElementById('loading-screen');
+          if (loader) {
+            loader.style.display = 'none';
+          }
+          document.body.classList.add('loaded');
+        }, 1500);
+      });
+    </script>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <!-- Mochi Floating Widget & Chat Box -->
+    <div class="mochi-floating-container" id="mochi-floating-container">
+      <button class="mascot-card mascot-idle" id="mascot-toggle" type="button" aria-label="Mochi, trợ lý ẩm thực. Bấm để mở chat.">
+        <img src="assets/images/mascot/chibi_cat_chef_00004_.png" alt="">
+        <span class="mascot-copy"><strong>Mochi</strong><span>Hỏi đáp món ăn</span></span>
+        <span class="mascot-hi" aria-hidden="true">Chat!</span>
+        <span class="mascot-speech" id="mascot-speech" aria-live="polite">Úm ba la bùm! Chào bạn, nay Mochi sẽ đồng hành cùng bạn nhaaaaa!</span>
+      </button>
+
+      <div class="mochi-chat-box" id="mochi-chat-box" aria-hidden="true">
+        <div class="mochi-chat-header">
+          <div class="mochi-chat-title-wrap">
+            <img src="assets/images/mascot/chibi_cat_chef_00004_.png" alt="">
+            <div>
+              <strong>Trợ lý Mochi 💗</strong>
+              <span>Hỏi về cách làm, xuất xứ, hương vị, đánh giá</span>
+            </div>
+          </div>
+          <button class="mochi-chat-close" id="mochi-chat-close" type="button" aria-label="Đóng chat">×</button>
+        </div>
+        <div class="mochi-chat-body" id="mochi-chat-body">
+          <div class="mochi-chat-msg mochi-bot-msg">
+            Úm ba la bùm! Chào bạn, nay Mochi sẽ đồng hành cùng bạn nhaaaaa! Bạn muốn hỏi Mochi về món ăn nào nè? (Ví dụ: <em>Cách làm phở bò thế nào?</em>, <em>Sushi xuất xứ nước nào?</em>, <em>Hương vị ra sao?</em>...)
+          </div>
+        </div>
+        <div class="mochi-chat-suggestions" id="mochi-chat-suggestions">
+          <button type="button" data-suggestion="Cách làm phở bò">Cách làm phở bò</button>
+          <button type="button" data-suggestion="Sushi xuất xứ nước nào">Sushi xuất xứ nước nào</button>
+          <button type="button" data-suggestion="Hương vị và đánh giá Pad Thai">Hương vị Pad Thai</button>
+        </div>
+        <form class="mochi-chat-form" id="mochi-chat-form">
+          <input type="text" id="mochi-chat-input" placeholder="Hỏi Mochi về món ăn..." autocomplete="off">
+          <button type="submit" aria-label="Gửi">➤</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
